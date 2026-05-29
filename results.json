@@ -1,0 +1,48 @@
+{
+  "_environment": {
+    "python": "3.14.4",
+    "machine": "arm64",
+    "system": "Darwin",
+    "processor": "arm"
+  },
+  "payg": {
+    "mode": "PAYG (no guard)",
+    "attempts": 100,
+    "payments_made": 100,
+    "blocked": 0,
+    "spent_usdc": "0.100000"
+  },
+  "guarded": {
+    "mode": "GUARD (max 0.05 USDC)",
+    "attempts": 100,
+    "payments_made": 50,
+    "blocked": 50,
+    "spent_usdc": "0.050000",
+    "first_block_at_call": 51,
+    "budget_remaining_usdc": "0.000000"
+  },
+  "ttl_expiry": {
+    "mode": "TTL guard (expires after 20 attempts)",
+    "attempts": 100,
+    "payments_made": 20,
+    "blocked": 80,
+    "first_block_at_call": 21,
+    "note": "budget was $999 and never the limiter — time was"
+  },
+  "refund_edgecase": {
+    "mode": "refund edge case",
+    "attempts": 5,
+    "successful_payments": 4,
+    "failed_after_reserve": 1,
+    "spent_usdc": "0.004000",
+    "expected_usdc": "0.004000",
+    "refund_correct": true
+  },
+  "throughput": {
+    "mode": "throughput",
+    "payments": 2000,
+    "seconds": 0.572,
+    "payments_per_sec": 3497,
+    "usdc_per_minute_at_0.001": 209.79
+  }
+}
